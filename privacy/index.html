@@ -1,0 +1,65 @@
+<!doctype html><!-- standard HTML5 page so stores and browsers render it predictably -->
+<html lang="en"><!-- English text, for screen readers and translation tools -->
+<head><!-- page metadata -->
+<meta charset="utf-8"><!-- UTF-8 so apostrophes and dashes display correctly -->
+<meta name="viewport" content="width=device-width, initial-scale=1"><!-- readable on phones, where store reviewers and players open it -->
+<title>Hordebound Privacy Policy</title><!-- tab title; stores link to this page by URL -->
+<style>/* minimal readable styling with a dark-mode variant */
+:root{--bg:#ffffff;--fg:#1d1d1f;--muted:#5a5a60;--rule:#e2e2e6;--link:#0b57d0}/* light colours */
+@media (prefers-color-scheme: dark){:root{--bg:#111114;--fg:#ececef;--muted:#a3a3aa;--rule:#2c2c32;--link:#8ab4f8}}/* dark colours when the phone is in dark mode */
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}/* system font, comfortable line height */
+main{max-width:720px;margin:0 auto;padding:32px 16px 64px}/* centred column with a 16px phone gutter */
+h1{font-size:1.8rem;line-height:1.2;margin:0 0 4px}/* page heading */
+h2{font-size:1.15rem;margin:32px 0 8px;padding-top:16px;border-top:1px solid var(--rule)}/* section headings with a divider */
+p,li{margin:0 0 10px}/* even paragraph spacing */
+.muted{color:var(--muted)}/* secondary text such as the date */
+a{color:var(--link)}/* readable links in both themes */
+</style><!-- end of styles -->
+</head><!-- end of metadata -->
+<body><!-- visible page -->
+<main><!-- the policy text -->
+<h1>Hordebound Privacy Policy</h1><!-- title -->
+<p class="muted">Effective 5 December 2026</p><!-- date this version took effect; change it whenever the text changes -->
+
+<p>Hordebound is a tower-defense game made by QuietRaid. This policy explains what information the game uses, on Android and iOS and in the browser version, and who sees it.</p><!-- scope -->
+
+<h2>The short version</h2><!-- plain summary first, as both stores encourage -->
+<ul><!-- summary points -->
+<li>You do not need an account, and we never ask for your name, email, location or contacts.</li><!-- no sign-up -->
+<li>Your progress is saved only on your own device.</li><!-- local saves -->
+<li>Payments are handled by Google Play or the App Store. We never see your card details.</li><!-- billing -->
+<li>The game shows no ads and does not use your device's advertising ID.</li><!-- 1.0 has no ad SDK (2026-12-05); rewritten before any ads are added -->
+<li>We do not sell your information, and the game has no analytics or tracking of its own.</li><!-- no selling, no analytics -->
+</ul><!-- end of summary -->
+
+<h2>Information saved on your device</h2><!-- localStorage -->
+<p>The game stores your progress and settings on your device: campaign progress, currencies, upgrades, sound and music settings, and the app icon you picked. This data never leaves your device through us. Uninstalling the game, or clearing its data, deletes it.</p><!-- what is saved and how to delete it -->
+
+<h2>Purchases</h2><!-- Google Play Billing / App Store via RevenueCat -->
+<p>The phone app sells optional in-app items. Google Play (on Android) or Apple's App Store (on iOS) handles the payment under its own privacy policy. We receive only a record that a purchase was made, never your payment details.</p><!-- the store processes payment -->
+<p>To check that purchases are genuine and to restore them on a new phone, the app uses RevenueCat. RevenueCat receives a random app user ID (not linked to your name or email), purchase receipts, the item bought, the price and currency, your country, and basic device details (device model, operating system and app version). See <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a>.</p><!-- receipt validation service -->
+
+<h2>Ads</h2><!-- 1.0 ships without ads (owner, 2026-12-04: launch without extras; no ad SDK in the app) -->
+<p>Hordebound has no ads, and the app contains no advertising or analytics service. If a later version adds optional ads, this page will be updated, with the date at the top changed, before that version is released.</p><!-- matches the store forms: no ads, no advertising ID -->
+
+<h2>Update check</h2><!-- the start-up fetch of version.json from GitHub -->
+<p>When the app starts, it downloads a small public file from GitHub that says which version of the game is newest, so it can tell you when an update is available. No game data or personal information is sent with it. GitHub, like any website, sees the request itself (your IP address and basic device details) under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p><!-- disclosed so the policy covers every network call the app makes -->
+
+<h2>The browser version</h2><!-- itch.io -->
+<p>The browser version runs on itch.io. It has no ads and no purchases, and it saves progress in your browser's local storage. itch.io's own <a href="https://itch.io/docs/legal/privacy-policy">privacy policy</a> covers its website.</p><!-- web build -->
+
+<h2>Children</h2><!-- 13+ audience -->
+<p>Hordebound is made for players aged 13 and over and is not directed at children under 13. We do not knowingly collect personal information from children. If you believe a child has provided information through the game, contact us and we will help remove it.</p><!-- COPPA-style statement -->
+
+<h2>Your choices and rights</h2><!-- GDPR / CCPA basics -->
+<p>Because we hold no account or profile about you, there is nothing on our side to look up, export or delete. Your saved game is deleted by uninstalling the app. For information held by Google, Apple, RevenueCat or itch.io, use the privacy tools those companies provide, linked above. Depending on where you live, you may have rights to access, correct or delete personal information and to object to its use; contact us and we will help.</p><!-- rights -->
+
+<h2>Changes to this policy</h2><!-- updates -->
+<p>If the game starts using information in a new way, we will update this page and change the date at the top before that version of the game is released.</p><!-- change notice -->
+
+<h2>Contact</h2><!-- contact point required by both stores -->
+<p>Questions about this policy: <strong><a href="mailto:quietraid.support@gmail.com">quietraid.support@gmail.com</a></strong></p><!-- public support address, chosen by the owner 2026-12-05 -->
+<p>See also the <a href="../terms/">Terms of Service</a>.</p><!-- link to the sister page, which links back here -->
+</main><!-- end of policy text -->
+</body><!-- end of visible page -->
+</html><!-- end of document -->
